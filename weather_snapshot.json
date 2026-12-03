@@ -1,627 +1,27 @@
 {
   "meta": {
-    "generated_at": "2026-11-30 18:06:32 UTC",
+    "generated_at": "2026-12-03 06:03:47 UTC",
     "location": "Suhl-Goldlauter, Thüringen",
     "lat": 50.631,
     "lon": 10.724,
     "source": "Open-Meteo + lokale Sensorik"
   },
   "current": {
-    "timestamp": "2026-11-30 23:00:00",
+    "timestamp": "2026-12-03 23:00:00",
     "source": "open-meteo",
-    "temperature": -0.9,
-    "humidity": 98,
+    "temperature": 3.8,
+    "humidity": 91,
     "precipitation": 0.0,
-    "wind_speed": 2.9,
-    "wind_direction": 120,
-    "wind_gust": 5.8,
+    "wind_speed": 3.1,
+    "wind_direction": 45,
+    "wind_gust": 3.6,
     "solar_radiation": 0.0,
     "uv_index": 0.0,
-    "apparent_temperature": -3.6,
-    "dew_point": -1.2,
+    "apparent_temperature": 1.6,
+    "dew_point": 2.5,
     "uv_alert": 0
   },
   "last_7_days": [
-    {
-      "timestamp": "2026-11-23 19:00:00",
-      "temperature": -3.8,
-      "precipitation": 0.0,
-      "wind_speed": 3.4,
-      "wind_direction": 252,
-      "humidity": 94,
-      "apparent_temperature": -7.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-23 20:00:00",
-      "temperature": -4.8,
-      "precipitation": 0.0,
-      "wind_speed": 3.6,
-      "wind_direction": 225,
-      "humidity": 100,
-      "apparent_temperature": -8.1,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-23 21:00:00",
-      "temperature": -5.0,
-      "precipitation": 0.0,
-      "wind_speed": 3.2,
-      "wind_direction": 207,
-      "humidity": 100,
-      "apparent_temperature": -8.2,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-23 22:00:00",
-      "temperature": -5.0,
-      "precipitation": 0.0,
-      "wind_speed": 1.1,
-      "wind_direction": 198,
-      "humidity": 100,
-      "apparent_temperature": -7.9,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-23 23:00:00",
-      "temperature": -4.9,
-      "precipitation": 0.0,
-      "wind_speed": 1.9,
-      "wind_direction": 158,
-      "humidity": 100,
-      "apparent_temperature": -8.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 00:00:00",
-      "temperature": -4.8,
-      "precipitation": 0.0,
-      "wind_speed": 2.6,
-      "wind_direction": 146,
-      "humidity": 99,
-      "apparent_temperature": -7.9,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 01:00:00",
-      "temperature": -4.7,
-      "precipitation": 0.0,
-      "wind_speed": 1.8,
-      "wind_direction": 191,
-      "humidity": 95,
-      "apparent_temperature": -7.7,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 02:00:00",
-      "temperature": -4.4,
-      "precipitation": 0.0,
-      "wind_speed": 1.3,
-      "wind_direction": 146,
-      "humidity": 90,
-      "apparent_temperature": -7.5,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 03:00:00",
-      "temperature": -4.0,
-      "precipitation": 0.0,
-      "wind_speed": 2.2,
-      "wind_direction": 180,
-      "humidity": 88,
-      "apparent_temperature": -7.1,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 04:00:00",
-      "temperature": -3.6,
-      "precipitation": 0.0,
-      "wind_speed": 2.5,
-      "wind_direction": 180,
-      "humidity": 87,
-      "apparent_temperature": -6.8,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 05:00:00",
-      "temperature": -3.7,
-      "precipitation": 0.0,
-      "wind_speed": 1.8,
-      "wind_direction": 169,
-      "humidity": 86,
-      "apparent_temperature": -6.8,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 06:00:00",
-      "temperature": -3.9,
-      "precipitation": 0.0,
-      "wind_speed": 1.3,
-      "wind_direction": 124,
-      "humidity": 85,
-      "apparent_temperature": -6.9,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 07:00:00",
-      "temperature": -3.9,
-      "precipitation": 0.0,
-      "wind_speed": 1.8,
-      "wind_direction": 169,
-      "humidity": 80,
-      "apparent_temperature": -7.1,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 08:00:00",
-      "temperature": -3.8,
-      "precipitation": 0.0,
-      "wind_speed": 1.9,
-      "wind_direction": 112,
-      "humidity": 82,
-      "apparent_temperature": -7.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 09:00:00",
-      "temperature": -3.2,
-      "precipitation": 0.0,
-      "wind_speed": 1.8,
-      "wind_direction": 127,
-      "humidity": 85,
-      "apparent_temperature": -6.3,
-      "uv_index": 0.2
-    },
-    {
-      "timestamp": "2026-11-24 10:00:00",
-      "temperature": -2.2,
-      "precipitation": 0.0,
-      "wind_speed": 0.8,
-      "wind_direction": 153,
-      "humidity": 77,
-      "apparent_temperature": -5.2,
-      "uv_index": 0.7
-    },
-    {
-      "timestamp": "2026-11-24 11:00:00",
-      "temperature": -0.9,
-      "precipitation": 0.0,
-      "wind_speed": 1.8,
-      "wind_direction": 217,
-      "humidity": 70,
-      "apparent_temperature": -4.0,
-      "uv_index": 1.2
-    },
-    {
-      "timestamp": "2026-11-24 12:00:00",
-      "temperature": 0.1,
-      "precipitation": 0.0,
-      "wind_speed": 2.6,
-      "wind_direction": 236,
-      "humidity": 69,
-      "apparent_temperature": -3.1,
-      "uv_index": 1.45
-    },
-    {
-      "timestamp": "2026-11-24 13:00:00",
-      "temperature": 0.6,
-      "precipitation": 0.0,
-      "wind_speed": 4.1,
-      "wind_direction": 232,
-      "humidity": 68,
-      "apparent_temperature": -2.7,
-      "uv_index": 1.5
-    },
-    {
-      "timestamp": "2026-11-24 14:00:00",
-      "temperature": 0.9,
-      "precipitation": 0.0,
-      "wind_speed": 5.4,
-      "wind_direction": 222,
-      "humidity": 68,
-      "apparent_temperature": -2.5,
-      "uv_index": 1.25
-    },
-    {
-      "timestamp": "2026-11-24 15:00:00",
-      "temperature": 0.4,
-      "precipitation": 0.0,
-      "wind_speed": 4.2,
-      "wind_direction": 211,
-      "humidity": 68,
-      "apparent_temperature": -3.0,
-      "uv_index": 0.75
-    },
-    {
-      "timestamp": "2026-11-24 16:00:00",
-      "temperature": -0.6,
-      "precipitation": 0.0,
-      "wind_speed": 2.6,
-      "wind_direction": 214,
-      "humidity": 77,
-      "apparent_temperature": -3.6,
-      "uv_index": 0.25
-    },
-    {
-      "timestamp": "2026-11-24 17:00:00",
-      "temperature": -1.8,
-      "precipitation": 0.0,
-      "wind_speed": 3.8,
-      "wind_direction": 73,
-      "humidity": 80,
-      "apparent_temperature": -5.1,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 18:00:00",
-      "temperature": -3.2,
-      "precipitation": 0.0,
-      "wind_speed": 4.9,
-      "wind_direction": 73,
-      "humidity": 86,
-      "apparent_temperature": -6.7,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 19:00:00",
-      "temperature": -3.5,
-      "precipitation": 0.0,
-      "wind_speed": 5.7,
-      "wind_direction": 72,
-      "humidity": 87,
-      "apparent_temperature": -7.1,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 20:00:00",
-      "temperature": -3.6,
-      "precipitation": 0.0,
-      "wind_speed": 3.9,
-      "wind_direction": 68,
-      "humidity": 86,
-      "apparent_temperature": -7.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 21:00:00",
-      "temperature": -3.8,
-      "precipitation": 0.0,
-      "wind_speed": 5.7,
-      "wind_direction": 72,
-      "humidity": 87,
-      "apparent_temperature": -7.4,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 22:00:00",
-      "temperature": -4.3,
-      "precipitation": 0.0,
-      "wind_speed": 5.1,
-      "wind_direction": 86,
-      "humidity": 87,
-      "apparent_temperature": -7.9,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-24 23:00:00",
-      "temperature": -4.6,
-      "precipitation": 0.0,
-      "wind_speed": 4.8,
-      "wind_direction": 77,
-      "humidity": 86,
-      "apparent_temperature": -8.2,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 00:00:00",
-      "temperature": -5.5,
-      "precipitation": 0.0,
-      "wind_speed": 5.9,
-      "wind_direction": 47,
-      "humidity": 90,
-      "apparent_temperature": -9.3,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 01:00:00",
-      "temperature": -5.3,
-      "precipitation": 0.0,
-      "wind_speed": 6.3,
-      "wind_direction": 59,
-      "humidity": 79,
-      "apparent_temperature": -9.3,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 02:00:00",
-      "temperature": -4.8,
-      "precipitation": 0.0,
-      "wind_speed": 5.5,
-      "wind_direction": 67,
-      "humidity": 77,
-      "apparent_temperature": -8.7,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 03:00:00",
-      "temperature": -5.9,
-      "precipitation": 0.0,
-      "wind_speed": 5.0,
-      "wind_direction": 60,
-      "humidity": 82,
-      "apparent_temperature": -9.8,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 04:00:00",
-      "temperature": -6.1,
-      "precipitation": 0.0,
-      "wind_speed": 6.8,
-      "wind_direction": 65,
-      "humidity": 79,
-      "apparent_temperature": -10.2,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 05:00:00",
-      "temperature": -5.5,
-      "precipitation": 0.0,
-      "wind_speed": 6.3,
-      "wind_direction": 59,
-      "humidity": 76,
-      "apparent_temperature": -9.5,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 06:00:00",
-      "temperature": -4.8,
-      "precipitation": 0.0,
-      "wind_speed": 7.0,
-      "wind_direction": 69,
-      "humidity": 71,
-      "apparent_temperature": -9.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 07:00:00",
-      "temperature": -4.6,
-      "precipitation": 0.0,
-      "wind_speed": 7.9,
-      "wind_direction": 66,
-      "humidity": 72,
-      "apparent_temperature": -8.9,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 08:00:00",
-      "temperature": -3.6,
-      "precipitation": 0.0,
-      "wind_speed": 9.2,
-      "wind_direction": 64,
-      "humidity": 62,
-      "apparent_temperature": -8.1,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 09:00:00",
-      "temperature": -2.6,
-      "precipitation": 0.0,
-      "wind_speed": 9.4,
-      "wind_direction": 72,
-      "humidity": 59,
-      "apparent_temperature": -7.2,
-      "uv_index": 0.2
-    },
-    {
-      "timestamp": "2026-11-25 10:00:00",
-      "temperature": -1.3,
-      "precipitation": 0.0,
-      "wind_speed": 12.9,
-      "wind_direction": 72,
-      "humidity": 57,
-      "apparent_temperature": -6.3,
-      "uv_index": 0.65
-    },
-    {
-      "timestamp": "2026-11-25 11:00:00",
-      "temperature": -0.2,
-      "precipitation": 0.0,
-      "wind_speed": 12.5,
-      "wind_direction": 78,
-      "humidity": 53,
-      "apparent_temperature": -5.2,
-      "uv_index": 1.1
-    },
-    {
-      "timestamp": "2026-11-25 12:00:00",
-      "temperature": 0.3,
-      "precipitation": 0.0,
-      "wind_speed": 12.4,
-      "wind_direction": 68,
-      "humidity": 54,
-      "apparent_temperature": -4.5,
-      "uv_index": 1.4
-    },
-    {
-      "timestamp": "2026-11-25 13:00:00",
-      "temperature": 0.7,
-      "precipitation": 0.0,
-      "wind_speed": 11.9,
-      "wind_direction": 61,
-      "humidity": 53,
-      "apparent_temperature": -4.1,
-      "uv_index": 1.45
-    },
-    {
-      "timestamp": "2026-11-25 14:00:00",
-      "temperature": -0.6,
-      "precipitation": 0.0,
-      "wind_speed": 16.8,
-      "wind_direction": 59,
-      "humidity": 64,
-      "apparent_temperature": -6.0,
-      "uv_index": 1.2
-    },
-    {
-      "timestamp": "2026-11-25 15:00:00",
-      "temperature": -1.6,
-      "precipitation": 0.0,
-      "wind_speed": 15.6,
-      "wind_direction": 61,
-      "humidity": 74,
-      "apparent_temperature": -6.7,
-      "uv_index": 0.75
-    },
-    {
-      "timestamp": "2026-11-25 16:00:00",
-      "temperature": -2.6,
-      "precipitation": 0.0,
-      "wind_speed": 17.5,
-      "wind_direction": 58,
-      "humidity": 80,
-      "apparent_temperature": -8.0,
-      "uv_index": 0.25
-    },
-    {
-      "timestamp": "2026-11-25 17:00:00",
-      "temperature": -3.6,
-      "precipitation": 0.0,
-      "wind_speed": 20.9,
-      "wind_direction": 58,
-      "humidity": 84,
-      "apparent_temperature": -9.5,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 18:00:00",
-      "temperature": -3.9,
-      "precipitation": 0.0,
-      "wind_speed": 25.3,
-      "wind_direction": 60,
-      "humidity": 87,
-      "apparent_temperature": -10.4,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 19:00:00",
-      "temperature": -3.8,
-      "precipitation": 0.0,
-      "wind_speed": 25.6,
-      "wind_direction": 61,
-      "humidity": 85,
-      "apparent_temperature": -10.4,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 20:00:00",
-      "temperature": -3.6,
-      "precipitation": 0.0,
-      "wind_speed": 24.1,
-      "wind_direction": 63,
-      "humidity": 84,
-      "apparent_temperature": -10.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 21:00:00",
-      "temperature": -3.9,
-      "precipitation": 0.0,
-      "wind_speed": 27.7,
-      "wind_direction": 58,
-      "humidity": 86,
-      "apparent_temperature": -10.8,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 22:00:00",
-      "temperature": -4.1,
-      "precipitation": 0.0,
-      "wind_speed": 30.8,
-      "wind_direction": 57,
-      "humidity": 86,
-      "apparent_temperature": -11.4,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-25 23:00:00",
-      "temperature": -3.9,
-      "precipitation": 0.0,
-      "wind_speed": 25.8,
-      "wind_direction": 62,
-      "humidity": 86,
-      "apparent_temperature": -10.5,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 00:00:00",
-      "temperature": -4.0,
-      "precipitation": 0.0,
-      "wind_speed": 20.1,
-      "wind_direction": 69,
-      "humidity": 89,
-      "apparent_temperature": -9.8,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 01:00:00",
-      "temperature": -3.9,
-      "precipitation": 0.0,
-      "wind_speed": 22.2,
-      "wind_direction": 61,
-      "humidity": 89,
-      "apparent_temperature": -10.0,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 02:00:00",
-      "temperature": -3.7,
-      "precipitation": 0.0,
-      "wind_speed": 26.6,
-      "wind_direction": 57,
-      "humidity": 89,
-      "apparent_temperature": -10.4,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 03:00:00",
-      "temperature": -3.7,
-      "precipitation": 0.0,
-      "wind_speed": 26.4,
-      "wind_direction": 55,
-      "humidity": 89,
-      "apparent_temperature": -10.3,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 04:00:00",
-      "temperature": -3.7,
-      "precipitation": 0.0,
-      "wind_speed": 26.1,
-      "wind_direction": 57,
-      "humidity": 91,
-      "apparent_temperature": -10.3,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 05:00:00",
-      "temperature": -3.5,
-      "precipitation": 0.0,
-      "wind_speed": 22.4,
-      "wind_direction": 66,
-      "humidity": 89,
-      "apparent_temperature": -9.5,
-      "uv_index": 0.0
-    },
-    {
-      "timestamp": "2026-11-26 06:00:00",
-      "temperature": -3.5,
-      "precipitation": 0.0,
-      "wind_speed": 18.8,
-      "wind_direction": 64,
-      "humidity": 90,
-      "apparent_temperature": -9.0,
-      "uv_index": 0.0
-    },
     {
       "timestamp": "2026-11-26 07:00:00",
       "temperature": -3.5,
@@ -1706,18 +1106,18 @@
       "timestamp": "2026-11-30 19:00:00",
       "temperature": -0.8,
       "precipitation": 0.0,
-      "wind_speed": 1.6,
-      "wind_direction": 153,
+      "wind_speed": 1.1,
+      "wind_direction": 162,
       "humidity": 98,
-      "apparent_temperature": -3.3,
+      "apparent_temperature": -3.2,
       "uv_index": 0.0
     },
     {
       "timestamp": "2026-11-30 20:00:00",
       "temperature": -0.8,
       "precipitation": 0.0,
-      "wind_speed": 1.1,
-      "wind_direction": 90,
+      "wind_speed": 0.7,
+      "wind_direction": 180,
       "humidity": 98,
       "apparent_temperature": -3.2,
       "uv_index": 0.0
@@ -1726,30 +1126,750 @@
       "timestamp": "2026-11-30 21:00:00",
       "temperature": -0.9,
       "precipitation": 0.0,
-      "wind_speed": 0.8,
-      "wind_direction": 117,
+      "wind_speed": 1.4,
+      "wind_direction": 180,
+      "humidity": 97,
+      "apparent_temperature": -3.4,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-11-30 22:00:00",
+      "temperature": -1.1,
+      "precipitation": 0.0,
+      "wind_speed": 2.2,
+      "wind_direction": 189,
+      "humidity": 97,
+      "apparent_temperature": -3.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-11-30 23:00:00",
+      "temperature": -1.1,
+      "precipitation": 0.0,
+      "wind_speed": 2.8,
+      "wind_direction": 140,
+      "humidity": 97,
+      "apparent_temperature": -3.9,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 00:00:00",
+      "temperature": -1.2,
+      "precipitation": 0.0,
+      "wind_speed": 2.6,
+      "wind_direction": 196,
+      "humidity": 96,
+      "apparent_temperature": -3.9,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 01:00:00",
+      "temperature": -1.5,
+      "precipitation": 0.0,
+      "wind_speed": 1.3,
+      "wind_direction": 146,
+      "humidity": 99,
+      "apparent_temperature": -4.0,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 02:00:00",
+      "temperature": -1.4,
+      "precipitation": 0.0,
+      "wind_speed": 1.1,
+      "wind_direction": 162,
+      "humidity": 98,
+      "apparent_temperature": -3.9,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 03:00:00",
+      "temperature": -1.4,
+      "precipitation": 0.0,
+      "wind_speed": 3.0,
+      "wind_direction": 166,
+      "humidity": 97,
+      "apparent_temperature": -4.2,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 04:00:00",
+      "temperature": -1.5,
+      "precipitation": 0.0,
+      "wind_speed": 2.8,
+      "wind_direction": 140,
+      "humidity": 98,
+      "apparent_temperature": -4.2,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 05:00:00",
+      "temperature": -1.4,
+      "precipitation": 0.0,
+      "wind_speed": 3.2,
+      "wind_direction": 153,
+      "humidity": 98,
+      "apparent_temperature": -4.2,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 06:00:00",
+      "temperature": -1.5,
+      "precipitation": 0.0,
+      "wind_speed": 3.1,
+      "wind_direction": 135,
+      "humidity": 96,
+      "apparent_temperature": -4.3,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 07:00:00",
+      "temperature": -1.2,
+      "precipitation": 0.0,
+      "wind_speed": 3.1,
+      "wind_direction": 159,
+      "humidity": 97,
+      "apparent_temperature": -4.0,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 08:00:00",
+      "temperature": -1.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.8,
+      "wind_direction": 140,
+      "humidity": 96,
+      "apparent_temperature": -3.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 09:00:00",
+      "temperature": -0.9,
+      "precipitation": 0.0,
+      "wind_speed": 2.5,
+      "wind_direction": 188,
+      "humidity": 98,
+      "apparent_temperature": -3.6,
+      "uv_index": 0.15
+    },
+    {
+      "timestamp": "2026-12-01 10:00:00",
+      "temperature": -0.6,
+      "precipitation": 0.0,
+      "wind_speed": 5.1,
+      "wind_direction": 184,
+      "humidity": 99,
+      "apparent_temperature": -3.5,
+      "uv_index": 0.6
+    },
+    {
+      "timestamp": "2026-12-01 11:00:00",
+      "temperature": 0.1,
+      "precipitation": 0.0,
+      "wind_speed": 4.7,
+      "wind_direction": 180,
+      "humidity": 96,
+      "apparent_temperature": -2.7,
+      "uv_index": 1.05
+    },
+    {
+      "timestamp": "2026-12-01 12:00:00",
+      "temperature": 0.4,
+      "precipitation": 0.0,
+      "wind_speed": 5.4,
+      "wind_direction": 184,
+      "humidity": 94,
+      "apparent_temperature": -2.5,
+      "uv_index": 1.3
+    },
+    {
+      "timestamp": "2026-12-01 13:00:00",
+      "temperature": 0.8,
+      "precipitation": 0.0,
+      "wind_speed": 5.8,
+      "wind_direction": 180,
+      "humidity": 95,
+      "apparent_temperature": -2.1,
+      "uv_index": 1.4
+    },
+    {
+      "timestamp": "2026-12-01 14:00:00",
+      "temperature": 0.8,
+      "precipitation": 0.0,
+      "wind_speed": 5.4,
+      "wind_direction": 184,
+      "humidity": 94,
+      "apparent_temperature": -2.1,
+      "uv_index": 1.05
+    },
+    {
+      "timestamp": "2026-12-01 15:00:00",
+      "temperature": 0.6,
+      "precipitation": 0.0,
+      "wind_speed": 5.2,
+      "wind_direction": 168,
+      "humidity": 95,
+      "apparent_temperature": -2.2,
+      "uv_index": 0.65
+    },
+    {
+      "timestamp": "2026-12-01 16:00:00",
+      "temperature": 0.4,
+      "precipitation": 0.0,
+      "wind_speed": 4.0,
+      "wind_direction": 185,
+      "humidity": 96,
+      "apparent_temperature": -2.3,
+      "uv_index": 0.2
+    },
+    {
+      "timestamp": "2026-12-01 17:00:00",
+      "temperature": 0.1,
+      "precipitation": 0.0,
+      "wind_speed": 5.4,
+      "wind_direction": 184,
+      "humidity": 99,
+      "apparent_temperature": -2.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 18:00:00",
+      "temperature": 0.2,
+      "precipitation": 0.0,
+      "wind_speed": 5.8,
+      "wind_direction": 180,
+      "humidity": 98,
+      "apparent_temperature": -2.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 19:00:00",
+      "temperature": 0.4,
+      "precipitation": 0.0,
+      "wind_speed": 5.2,
+      "wind_direction": 192,
+      "humidity": 96,
+      "apparent_temperature": -2.5,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 20:00:00",
+      "temperature": 0.4,
+      "precipitation": 0.0,
+      "wind_speed": 7.2,
+      "wind_direction": 186,
+      "humidity": 96,
+      "apparent_temperature": -2.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 21:00:00",
+      "temperature": 0.2,
+      "precipitation": 0.0,
+      "wind_speed": 7.2,
+      "wind_direction": 183,
+      "humidity": 96,
+      "apparent_temperature": -3.0,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 22:00:00",
+      "temperature": 0.3,
+      "precipitation": 0.0,
+      "wind_speed": 8.3,
+      "wind_direction": 185,
+      "humidity": 96,
+      "apparent_temperature": -3.1,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-01 23:00:00",
+      "temperature": 0.0,
+      "precipitation": 0.0,
+      "wind_speed": 6.5,
+      "wind_direction": 186,
+      "humidity": 96,
+      "apparent_temperature": -3.1,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 00:00:00",
+      "temperature": -0.2,
+      "precipitation": 0.0,
+      "wind_speed": 6.3,
+      "wind_direction": 193,
       "humidity": 99,
       "apparent_temperature": -3.2,
       "uv_index": 0.0
     },
     {
-      "timestamp": "2026-11-30 22:00:00",
-      "temperature": -0.9,
+      "timestamp": "2026-12-02 01:00:00",
+      "temperature": -0.3,
       "precipitation": 0.0,
-      "wind_speed": 0.7,
-      "wind_direction": 180,
-      "humidity": 98,
-      "apparent_temperature": -3.3,
+      "wind_speed": 6.6,
+      "wind_direction": 189,
+      "humidity": 99,
+      "apparent_temperature": -3.5,
       "uv_index": 0.0
     },
     {
-      "timestamp": "2026-11-30 23:00:00",
+      "timestamp": "2026-12-02 02:00:00",
+      "temperature": -0.6,
+      "precipitation": 0.0,
+      "wind_speed": 6.1,
+      "wind_direction": 180,
+      "humidity": 99,
+      "apparent_temperature": -3.7,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 03:00:00",
       "temperature": -0.9,
       "precipitation": 0.0,
+      "wind_speed": 6.5,
+      "wind_direction": 183,
+      "humidity": 99,
+      "apparent_temperature": -4.1,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 04:00:00",
+      "temperature": -1.2,
+      "precipitation": 0.0,
+      "wind_speed": 6.2,
+      "wind_direction": 187,
+      "humidity": 100,
+      "apparent_temperature": -4.3,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 05:00:00",
+      "temperature": -1.3,
+      "precipitation": 0.0,
+      "wind_speed": 5.4,
+      "wind_direction": 172,
+      "humidity": 100,
+      "apparent_temperature": -4.4,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 06:00:00",
+      "temperature": -1.4,
+      "precipitation": 0.0,
+      "wind_speed": 5.8,
+      "wind_direction": 176,
+      "humidity": 100,
+      "apparent_temperature": -4.5,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 07:00:00",
+      "temperature": -1.5,
+      "precipitation": 0.0,
+      "wind_speed": 5.8,
+      "wind_direction": 173,
+      "humidity": 100,
+      "apparent_temperature": -4.7,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 08:00:00",
+      "temperature": -1.6,
+      "precipitation": 0.0,
+      "wind_speed": 4.7,
+      "wind_direction": 176,
+      "humidity": 100,
+      "apparent_temperature": -4.6,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 09:00:00",
+      "temperature": -1.6,
+      "precipitation": 0.0,
+      "wind_speed": 5.4,
+      "wind_direction": 172,
+      "humidity": 100,
+      "apparent_temperature": -4.7,
+      "uv_index": 0.15
+    },
+    {
+      "timestamp": "2026-12-02 10:00:00",
+      "temperature": -1.3,
+      "precipitation": 0.0,
+      "wind_speed": 6.1,
+      "wind_direction": 180,
+      "humidity": 100,
+      "apparent_temperature": -4.5,
+      "uv_index": 0.6
+    },
+    {
+      "timestamp": "2026-12-02 11:00:00",
+      "temperature": -1.1,
+      "precipitation": 0.0,
+      "wind_speed": 5.8,
+      "wind_direction": 187,
+      "humidity": 100,
+      "apparent_temperature": -4.2,
+      "uv_index": 1.05
+    },
+    {
+      "timestamp": "2026-12-02 12:00:00",
+      "temperature": -1.2,
+      "precipitation": 0.0,
+      "wind_speed": 6.3,
+      "wind_direction": 193,
+      "humidity": 100,
+      "apparent_temperature": -4.4,
+      "uv_index": 1.35
+    },
+    {
+      "timestamp": "2026-12-02 13:00:00",
+      "temperature": -1.3,
+      "precipitation": 0.0,
+      "wind_speed": 5.4,
+      "wind_direction": 200,
+      "humidity": 100,
+      "apparent_temperature": -4.3,
+      "uv_index": 1.4
+    },
+    {
+      "timestamp": "2026-12-02 14:00:00",
+      "temperature": -1.3,
+      "precipitation": 0.0,
+      "wind_speed": 5.1,
+      "wind_direction": 188,
+      "humidity": 100,
+      "apparent_temperature": -4.3,
+      "uv_index": 1.15
+    },
+    {
+      "timestamp": "2026-12-02 15:00:00",
+      "temperature": -1.4,
+      "precipitation": 0.0,
+      "wind_speed": 4.5,
+      "wind_direction": 194,
+      "humidity": 100,
+      "apparent_temperature": -4.3,
+      "uv_index": 0.7
+    },
+    {
+      "timestamp": "2026-12-02 16:00:00",
+      "temperature": -1.7,
+      "precipitation": 0.0,
+      "wind_speed": 4.3,
+      "wind_direction": 204,
+      "humidity": 100,
+      "apparent_temperature": -4.7,
+      "uv_index": 0.15
+    },
+    {
+      "timestamp": "2026-12-02 17:00:00",
+      "temperature": -1.9,
+      "precipitation": 0.0,
+      "wind_speed": 3.8,
+      "wind_direction": 163,
+      "humidity": 100,
+      "apparent_temperature": -4.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 18:00:00",
+      "temperature": -2.0,
+      "precipitation": 0.0,
       "wind_speed": 2.9,
-      "wind_direction": 120,
+      "wind_direction": 150,
+      "humidity": 99,
+      "apparent_temperature": -4.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 19:00:00",
+      "temperature": -2.1,
+      "precipitation": 0.0,
+      "wind_speed": 3.3,
+      "wind_direction": 131,
+      "humidity": 99,
+      "apparent_temperature": -5.0,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 20:00:00",
+      "temperature": -2.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.9,
+      "wind_direction": 173,
       "humidity": 98,
-      "apparent_temperature": -3.6,
+      "apparent_temperature": -4.9,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 21:00:00",
+      "temperature": -2.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.3,
+      "wind_direction": 141,
+      "humidity": 98,
+      "apparent_temperature": -4.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 22:00:00",
+      "temperature": -2.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.5,
+      "wind_direction": 180,
+      "humidity": 99,
+      "apparent_temperature": -4.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-02 23:00:00",
+      "temperature": -1.9,
+      "precipitation": 0.0,
+      "wind_speed": 2.8,
+      "wind_direction": 130,
+      "humidity": 100,
+      "apparent_temperature": -4.7,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 00:00:00",
+      "temperature": -1.9,
+      "precipitation": 0.0,
+      "wind_speed": 2.6,
+      "wind_direction": 146,
+      "humidity": 99,
+      "apparent_temperature": -4.6,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 01:00:00",
+      "temperature": -1.7,
+      "precipitation": 0.0,
+      "wind_speed": 1.3,
+      "wind_direction": 124,
+      "humidity": 100,
+      "apparent_temperature": -4.2,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 02:00:00",
+      "temperature": -1.7,
+      "precipitation": 0.0,
+      "wind_speed": 2.3,
+      "wind_direction": 162,
+      "humidity": 98,
+      "apparent_temperature": -4.4,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 03:00:00",
+      "temperature": -1.6,
+      "precipitation": 0.0,
+      "wind_speed": 1.9,
+      "wind_direction": 158,
+      "humidity": 98,
+      "apparent_temperature": -4.3,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 04:00:00",
+      "temperature": -1.7,
+      "precipitation": 0.0,
+      "wind_speed": 1.1,
+      "wind_direction": 108,
+      "humidity": 99,
+      "apparent_temperature": -4.2,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 05:00:00",
+      "temperature": -1.6,
+      "precipitation": 0.0,
+      "wind_speed": 1.5,
+      "wind_direction": 135,
+      "humidity": 98,
+      "apparent_temperature": -4.2,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 06:00:00",
+      "temperature": -1.6,
+      "precipitation": 0.0,
+      "wind_speed": 1.8,
+      "wind_direction": 143,
+      "humidity": 95,
+      "apparent_temperature": -4.3,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 07:00:00",
+      "temperature": -1.1,
+      "precipitation": 0.0,
+      "wind_speed": 2.6,
+      "wind_direction": 164,
+      "humidity": 92,
+      "apparent_temperature": -3.9,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 08:00:00",
+      "temperature": -1.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.2,
+      "wind_direction": 180,
+      "humidity": 92,
+      "apparent_temperature": -3.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 09:00:00",
+      "temperature": 0.4,
+      "precipitation": 0.0,
+      "wind_speed": 4.2,
+      "wind_direction": 200,
+      "humidity": 93,
+      "apparent_temperature": -2.4,
+      "uv_index": 0.05
+    },
+    {
+      "timestamp": "2026-12-03 10:00:00",
+      "temperature": -0.3,
+      "precipitation": 0.0,
+      "wind_speed": 3.8,
+      "wind_direction": 229,
+      "humidity": 94,
+      "apparent_temperature": -3.1,
+      "uv_index": 0.3
+    },
+    {
+      "timestamp": "2026-12-03 11:00:00",
+      "temperature": 0.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.1,
+      "wind_direction": 239,
+      "humidity": 92,
+      "apparent_temperature": -2.5,
+      "uv_index": 0.5
+    },
+    {
+      "timestamp": "2026-12-03 12:00:00",
+      "temperature": 1.0,
+      "precipitation": 0.0,
+      "wind_speed": 2.3,
+      "wind_direction": 219,
+      "humidity": 96,
+      "apparent_temperature": -1.3,
+      "uv_index": 0.65
+    },
+    {
+      "timestamp": "2026-12-03 13:00:00",
+      "temperature": 1.8,
+      "precipitation": 0.0,
+      "wind_speed": 3.3,
+      "wind_direction": 229,
+      "humidity": 97,
+      "apparent_temperature": -0.5,
+      "uv_index": 0.6
+    },
+    {
+      "timestamp": "2026-12-03 14:00:00",
+      "temperature": 1.9,
+      "precipitation": 0.0,
+      "wind_speed": 2.6,
+      "wind_direction": 214,
+      "humidity": 98,
+      "apparent_temperature": -0.3,
+      "uv_index": 0.35
+    },
+    {
+      "timestamp": "2026-12-03 15:00:00",
+      "temperature": 1.8,
+      "precipitation": 0.0,
+      "wind_speed": 3.3,
+      "wind_direction": 229,
+      "humidity": 98,
+      "apparent_temperature": -0.6,
+      "uv_index": 0.3
+    },
+    {
+      "timestamp": "2026-12-03 16:00:00",
+      "temperature": 2.1,
+      "precipitation": 0.0,
+      "wind_speed": 1.6,
+      "wind_direction": 207,
+      "humidity": 97,
+      "apparent_temperature": 0.0,
+      "uv_index": 0.1
+    },
+    {
+      "timestamp": "2026-12-03 17:00:00",
+      "temperature": 1.9,
+      "precipitation": 0.0,
+      "wind_speed": 3.4,
+      "wind_direction": 212,
+      "humidity": 97,
+      "apparent_temperature": -0.4,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 18:00:00",
+      "temperature": 1.9,
+      "precipitation": 0.0,
+      "wind_speed": 1.1,
+      "wind_direction": 198,
+      "humidity": 98,
+      "apparent_temperature": -0.1,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 19:00:00",
+      "temperature": 2.9,
+      "precipitation": 0.0,
+      "wind_speed": 0.8,
+      "wind_direction": 27,
+      "humidity": 96,
+      "apparent_temperature": 1.0,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 20:00:00",
+      "temperature": 3.5,
+      "precipitation": 0.0,
+      "wind_speed": 0.5,
+      "wind_direction": 45,
+      "humidity": 93,
+      "apparent_temperature": 1.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 21:00:00",
+      "temperature": 3.5,
+      "precipitation": 0.0,
+      "wind_speed": 0.4,
+      "wind_direction": 90,
+      "humidity": 93,
+      "apparent_temperature": 1.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 22:00:00",
+      "temperature": 3.7,
+      "precipitation": 0.0,
+      "wind_speed": 1.5,
+      "wind_direction": 45,
+      "humidity": 92,
+      "apparent_temperature": 1.8,
+      "uv_index": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 23:00:00",
+      "temperature": 3.8,
+      "precipitation": 0.0,
+      "wind_speed": 3.1,
+      "wind_direction": 45,
+      "humidity": 91,
+      "apparent_temperature": 1.6,
       "uv_index": 0.0
     }
   ],
@@ -1805,10 +1925,17 @@
     },
     {
       "month": "2026-11",
-      "avg_temp": 1.5,
-      "total_precip": 63.0,
+      "avg_temp": 1.4,
+      "total_precip": 69.5,
       "max_temp": 9.1,
       "min_temp": -6.1
+    },
+    {
+      "month": "2026-12",
+      "avg_temp": -0.4,
+      "total_precip": 0.0,
+      "max_temp": 3.8,
+      "min_temp": -2.1
     }
   ],
   "records": {
